@@ -16,6 +16,8 @@ LinArt Cut is a video editor for Windows 10 and 11 (64-bit), free of charge, for
 
 You need 16 GB of memory and a processor with 4 cores and AVX2. Subtitles and dubbing need models that you download once.
 
+**The program is free of charge and provided as is, without warranty. We are liable only where the law requires it. Keep a copy of important files.**
+
 You may use the program free of charge and pass it on complete and unchanged, without taking money for it. Your films are yours. The full text is in [LICENSE.txt](LICENSE.txt); the German text prevails. FFmpeg and other parts keep their own licences; [the source code of FFmpeg and its GPL parts](https://github.com/Vikinges/linart-cut/releases/download/v2.6.8-beta/LinArtCut-2.6.8-ffmpeg-source.zip) lies beside the download.
 
 Something doesn’t work? Write to vladimir@linart.club.
@@ -32,6 +34,8 @@ LinArt Cut ist ein Videoeditor für Windows 10 und 11 (64 Bit), kostenlos, auch 
 
 Sie brauchen 16 GB Arbeitsspeicher und einen Prozessor mit 4 Kernen und AVX2. Für Untertitel und Vertonung laden Sie einmal Modelle herunter.
 
+**Das Programm ist kostenlos und wird so überlassen, wie es ist, ohne Gewährleistung. Wir haften nur, soweit das Gesetz es verlangt. Sichern Sie wichtige Dateien.**
+
 Sie dürfen das Programm kostenlos benutzen und vollständig, unverändert und ohne Geld dafür zu nehmen weitergeben. Ihre Filme gehören Ihnen. Es gilt der Text in [LICENSE.txt](LICENSE.txt). FFmpeg und andere Teile behalten ihre eigenen Lizenzen; [der Quellcode von FFmpeg und seinen GPL-Teilen](https://github.com/Vikinges/linart-cut/releases/download/v2.6.8-beta/LinArtCut-2.6.8-ffmpeg-source.zip) liegt neben dem Download.
 
 Etwas funktioniert nicht? Schreiben Sie an vladimir@linart.club.
@@ -47,6 +51,8 @@ LinArt Cut — видеоредактор для Windows 10 и 11 (64 бит). �
 3. Щёлкните дважды по значку LinArt Cut на рабочем столе и перетащите видео в окно.
 
 Нужны 16 ГБ памяти и процессор с 4 ядрами и AVX2. Для субтитров и переозвучки нужно один раз скачать модели.
+
+**Программа бесплатная и распространяется как есть, без гарантий. Ответственность мы несём только там, где её требует закон. Сделайте копию важных файлов.**
 
 Программой можно пользоваться бесплатно и передавать её другим: целиком, без изменений и без денег. Ваши фильмы принадлежат вам. Действует текст в [LICENSE.txt](LICENSE.txt), главный из них немецкий. У FFmpeg и других частей свои лицензии; [исходный код FFmpeg и его частей под GPL](https://github.com/Vikinges/linart-cut/releases/download/v2.6.8-beta/LinArtCut-2.6.8-ffmpeg-source.zip) лежит рядом с загрузкой.
 
