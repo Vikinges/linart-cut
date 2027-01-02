@@ -2,7 +2,7 @@ LinArt Cut: Lizenz für das kostenlose Programm
 
 Kurz gesagt: LinArt Cut kostet nichts und wird so überlassen, wie es ist, ohne Gewährleistung; wofür wir trotzdem haften, steht in Punkt 7.
 
-Fassung vom 1. Januar 2027 für LinArt Cut 2.6.9 (Beta).
+Fassung vom 2. Januar 2027 für LinArt Cut 2.7.1 (Beta).
 
 Copyright © 2026 Vladimir Linartas, LinArt Labs, https://linart.club („wir“). „Das Programm“ ist LinArt Cut, so wie wir es veröffentlichen.
 
@@ -70,7 +70,7 @@ LinArt Cut: licence for the free program
 
 In short: LinArt Cut costs nothing and is given as it is, without warranty; point 7 says what we are liable for all the same.
 
-Version of 1 January 2027 for LinArt Cut 2.6.9 (Beta).
+Version of 2 January 2027 for LinArt Cut 2.7.1 (Beta).
 
 Copyright © 2026 Vladimir Linartas, LinArt Labs, https://linart.club ("we"). "The program" is LinArt Cut as we publish it.
 
